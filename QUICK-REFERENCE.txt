@@ -1,0 +1,121 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    QUICK REFERENCE - MICROSOFT SWAY                          ║
+║              Digital Citizen vs Citizen Journalism                           ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ LANGKAH CEPAT                                                                │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+1. Buka: https://sway.office.com
+2. Login dengan akun Microsoft
+3. Klik "Create New"
+4. Pilih "Start from blank"
+5. Copy-paste konten dari sway-content-guide.md
+6. Pilih Design style
+7. Preview dengan "Play"
+8. Share dan copy link
+9. Submit link Anda
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ STRUKTUR 8 SLIDES                                                            │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+📌 SLIDE 1: Judul Utama
+   "Digital Citizen vs Citizen Journalism"
+
+📌 SLIDE 2: Pendahuluan
+   Penjelasan singkat tentang kedua konsep
+
+📌 SLIDE 3: Digital Citizen - Overview
+   Fokus: Perilaku etika dan penggunaan teknologi bertanggung jawab
+   - Definisi
+   - Tujuan
+
+📌 SLIDE 4: Digital Citizen - Aktivitas
+   - Belajar
+   - Berbelanja
+   - Interaksi sosial
+   - Partisipasi sipil
+
+📌 SLIDE 5: Citizen Journalism - Overview
+   Fokus: Konten informasi dan pelaporan berita
+   - Definisi
+   - Tujuan
+
+📌 SLIDE 6: Citizen Journalism - Aktivitas
+   - Mengumpulkan fakta
+   - Memotret/merekam
+   - Menulis laporan
+   - Menyebarkan
+
+📌 SLIDE 7: PERBANDINGAN (Gunakan Comparison Card!)
+   
+   KIRI: Digital Citizen              KANAN: Citizen Journalism
+   ─────────────────────              ──────────────────────────
+   ✓ Melek Digital                    ✓ Non-Profesional
+   ✓ Etika & Sopan Santun             ✓ Cepat & Real-Time
+   ✓ Kesadaran Keamanan               ✓ Alat Pribadi
+   ✓ Tanggung Jawab Hukum             ✓ Fokus Lokal
+   ✓ Partisipasi Positif              ✓ Potensi Subjektivitas
+
+📌 SLIDE 8: Kesimpulan
+   Kedua konsep saling melengkapi dalam ekosistem digital
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ CARD TYPES YANG DIGUNAKAN                                                   │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+🎴 Title Card       → Slide 1 (Judul utama)
+🎴 Heading Card     → Judul setiap section
+🎴 Text Card        → Konten paragraf dan list
+🎴 Comparison Card  → Slide 7 (Perbandingan)
+🎴 Emphasis Card    → Highlight poin penting
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ TIPS DESAIN                                                                  │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+✨ Pilih style: Bold, Trendy, atau Minimal
+✨ Gunakan emoji yang sudah disediakan di konten
+✨ Tambahkan gambar dari library Sway
+✨ Jangan terlalu banyak teks per slide
+✨ Pastikan warna konsisten
+✨ Preview di mode mobile dan desktop
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ SHARING SETTINGS                                                             │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+⚙️  Klik "Share" di pojok kanan atas
+⚙️  Pilih: "Anyone with the link can view"
+⚙️  Copy link yang diberikan
+⚙️  Format: https://sway.office.com/[kode-unik]
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ CHECKLIST SEBELUM SUBMIT                                                     │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+☐ Semua 8 slide sudah lengkap
+☐ Konten akurat sesuai materi
+☐ Desain menarik dan profesional
+☐ Sudah tambahkan visual
+☐ Sudah preview dengan "Play"
+☐ Link sharing sudah di-copy
+☐ Setting: "Anyone with the link can view"
+☐ Link sudah ditest (buka di incognito)
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ FORMAT JAWABAN                                                               │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+Link Microsoft Sway:
+https://sway.office.com/[kode-unik-anda]
+
+atau
+
+https://sway.cloud.microsoft/[kode-unik-anda]
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                         SELAMAT MENGERJAKAN! 🎉                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
